@@ -8,12 +8,11 @@ from fairpoint.models import Coord, GridCell, Participant, TravelMode
 
 EARTH_RADIUS_M: float = 6_371_000.0
 DETOUR_FACTOR: float = 1.35
-GRID_STEP_DEG: float = 0.001  # ~111 м по широте
+GRID_STEP_DEG: float = 0.001
 
-# Средние городские скорости (м/с) для резервного расчёта при недоступности OSRM.
 AVG_SPEED_MPS: dict[TravelMode, float] = {
-    "driving": 30_000.0 / 3_600.0,  # ~30 км/ч по городу
-    "foot": 5_000.0 / 3_600.0,  # ~5 км/ч пешком
+    "driving": 30_000.0 / 3_600.0,
+    "foot": 5_000.0 / 3_600.0,
 }
 
 

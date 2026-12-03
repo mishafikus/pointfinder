@@ -15,9 +15,8 @@ from fairpoint.geo import (
 )
 from fairpoint.models import Coord, GridCell, Participant, match_category
 
-# Опорные точки в Екатеринбурге
-SQUARE_1905: Coord = (56.8380, 60.5975)  # Площадь 1905 года
-URFU_MAIN: Coord = (56.8440, 60.6538)  # Главный корпус УрФУ
+SQUARE_1905: Coord = (56.8380, 60.5975)
+URFU_MAIN: Coord = (56.8440, 60.6538)
 
 
 def test_participant_validation() -> None:
