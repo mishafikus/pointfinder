@@ -1,9 +1,8 @@
 const EKB_CENTER = [56.8380, 60.5975];
 
-const map = L.map("map").setView(EKB_CENTER, 13);
+const map = L.map("map", { attributionControl: false }).setView(EKB_CENTER, 13);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
-  attribution: "&copy; OpenStreetMap contributors",
 }).addTo(map);
 
 const participantLayer = L.layerGroup().addTo(map);
